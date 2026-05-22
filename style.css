@@ -1,0 +1,141 @@
+.bg-chocolate {
+  background-color: #351c02;
+  color: white;
+}
+
+.btn_inferior {
+    background-color: #351c02;
+    color: white;
+    text-decoration: none;
+}
+
+.linha-divisoria {
+  border: none;
+  border-top: 1px solid #fff;
+  margin: 0; /* sem espaço extra */
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-image: none; /* remove ícone padrão */
+}
+
+.carousel-control-prev::after,
+.carousel-control-next::after {
+  font-size: 3rem;
+  color: #8f8f8f; /* branco para contraste */
+}
+
+.carousel-control-prev::after {
+  content: '‹';
+}
+
+.carousel-control-next::after {
+  content: '›';
+}
+
+/* Página Login */
+.container-login {
+  display: flex;
+  height: 100vh; /* ocupa toda a altura da tela */
+}
+
+.col-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: right center; /* 👈 muda o foco */
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+}
+.btn-entrar{
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+    background-color: #242424;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-entrar:hover {
+    background-color: #242424; /* cor um pouco mais clara */
+    color: white;
+}
+.opcoesLogin{
+  display: flex;
+  justify-content: space-between;
+}
+/*Cadastro*/
+.Cadastro {
+    width: 420px;
+    background-color: white;
+    margin: 80px auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.btn_cadastrar {
+    width: 50%;
+    padding: 10px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+    background-color: #242424;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+
+.voltar {
+    width: 40%;
+    padding: 10px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+    background-color: #d3a36f;
+    color: white;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.footer-img {
+    width: 100%;
+    height: 180px;
+    background: url('img/footerIndex.jpg') center/cover no-repeat;
+
+    position: relative;
+}
+
+/* Página faleConosco
+/* Garante que o botão fique acima do overlay */
+.footer-img a {
+    position: relative;
+    z-index: 1;
+}
+.btn-outline-chocolate {
+    color: #5a2d0c; /* cor da fonte */
+    border: 2px solid #5a2d0c; /* contorno */
+}
+.btn-outline-chocolate:hover {
+    background-color: #5a2d0c;
+    color: #fff;
+    transform: scale(1.05);
+}
+
+.btn-chocolate{
+  background-color: #5a2d0c;
+  color: white;
+}
+.btn-chocolate:hover{
+  border-color: #582e00;
+  background-color: #d3a36f;
+  color: #351c02;
+}
