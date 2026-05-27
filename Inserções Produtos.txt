@@ -1,0 +1,89 @@
+-- Inserções Produtos
+-- Marcas
+	-- 1: Nestle
+	-- 2: Garoto
+	-- 3: Cacau Show
+	-- 4: Brasil Cacau
+
+-- Categoria
+	-- 1: Barra
+	-- 2: Caixa
+	-- 3: Trufa
+	--????
+	-- 4: Ovo de Páscoa Infantil
+
+INSERT INTO categoria (nome) VALUES ("Barra"), ("Caixa"), ("Trufa"), ("Ovo de Páscoa Infantil");
+
+INSERT INTO marca (nome) VALUES ("Nestle"), ("Garoto"), ("Cacau Show"), ("Brasil Cacau");
+
+
+INSERT INTO produto (nome, descricao, preco, imagem, qtd_estoque, marcaId, categoriaId) 
+VALUES 
+("Caixa de Bombons Sortidos Cacau Show G 300g",
+"Bombons clássicos em sabores sofisticados e irresistíveis, em uma embalagem elegante, perfeita para presentear.",
+ 119.99,"produto7.png", 100, 3, 2),
+ 
+("Caixa de Bombons e Tabletes laCreme Sortidos 260g",
+"Bombons e tabletes sortidos nos sabores ao leite, branco e pistache, em uma embalagem 3D, perfeira para presentear e tornar os momentos especiais.",
+ 99.99,"produto8.png", 100, 3, 2),
+ 
+("Caixa de Bombons Sortidos Cacau Show M 160g",
+"Bombons clássicos em sabores variados que combinam textura e sabor, em uma embalagem elegante, ideal para presentear e surpreender.",
+ 79.99,"produto9.png", 100, 3, 2),
+ 
+("Caixa Artesanal de Bombons Delícias de Amor 153g",
+"Tablete de chocolate ao leite decorado com chocolate branco e bombons sortidos.",
+ 62.99,"produto10.png", 100, 3, 2),
+
+("Caixa de Bombons Mini Show laCreme ao Leite 108g",
+"Saboreie os deliciosos bombons ao leite da Cacau Show com a Caixa de Bombons Mini Show laCreme ao Leite, ideal para presentear ou se deliciar durante o dia!",
+ 39.99,"produto11.png", 100, 3, 2),
+ 
+("Caixa de Bombons Mini Show laCreme Sortido 108g",
+"Descubra a Caixa de Bombons Mini Show laCreme Sortido da Cacau Show e aprecie os variados sabores dos deliciosos bombons laCreme, de chocolate ao leite e branco.",
+39.99, "produto12.png", 100, 3, 2);
+
+-- Dia Dois
+INSERT INTO produto (nome, descricao, preco, imagem, qtd_estoque, marcaId, categoriaId) 
+VALUES ("Trufa Ovomaltine® 25g ", "", 5.49, "produto13.png", 100, 4, 3);
+
+INSERT INTO produto (nome, descricao, preco, imagem, qtd_estoque, marcaId, categoriaId) 
+VALUES ("Trufa Maracujá 25g", "", 5.19, "produto14.png", 100, 4, 3),
+
+("Minitrufa ao leite Pistache 12g", "", 2.99, "produto15.png", 100, 4, 3),
+
+("Minitrufa Gato Mia 12g", "", 2.99, "produto16.png", 100, 4, 3),
+
+("Trufa Avelã 25g", "", 5.19, "produto17.png", 100, 4, 3),
+
+("Trufa ao leite Gato Mia 25g", "", 4.39, "produto18.png", 100, 4, 3),
+
+("Trufa Duo 25g", "", 5.19, "produto19.png", 100, 4, 3),
+
+("Minitrufa Tradicional 12g", "", 2.99, "produto20.png", 100, 4, 3),
+
+("Trufa Brigadeiro 25g", "", 5.19, "produto21.png", 100, 4, 3),
+
+("Trufa 60% Cacau 25g", "", 5.19, "produto22.png", 100, 4, 3);
+ 
+ -- Dia Três
+ 
+INSERT INTO Categoria (nome) VALUE ("Ovo de Páscoa Infantil"); 
+ 
+INSERT INTO produto (nome, descricao, preco, imagem, qtd_estoque, marcaId, categoriaId) 
+VALUES ("Ovo de Páscoa ao Leite Pelúcia Batman 170g", "Ovo de páscoa ao leite, drageados crocantes e um chaveiro de pelúcia do Batman.", 79.99, "produto23.png", 100, 3, 4),
+("Ovo de Páscoa Pelúcia Patrick Bob Esponja 170g", "O Ovo de Páscoa Pelúcia Patrick Bob Esponja feito com chocolate ao leite, drageados crocantes e uma pelúcia do personagem Patrick.", 95.99, "produto24.png", 100, 3, 4),
+("Ovo de Páscoa ao Leite Meninas Superpoderosas Bolsa Lindinha 170g", "Ovo de chocolate ao leite com drageados crocantes e bolsa exclusiva da Lindinha. Uma combinação deliciosa e cheia de diversão para alegrar a Páscoa!", 95.99, "produto25.png", 100, 3, 4),
+("Ovo de Páscoa ao Leite Meninas Superpoderosas Bolsa Florzinha 170g", "Ovo de chocolate ao leite com drageados crocantes e bolsa exclusiva da Florzinha. Uma combinação deliciosa e cheia de diversão para alegrar a Páscoa!", 95.99, "produto26.png", 100, 3, 4),
+("Ovo de Páscoa ao Leite Meninas Superpoderosas Bolsa Docinho 170g", "Ovo de chocolate ao leite com drageados crocantes e bolsa exclusiva da Docinho. Uma combinação deliciosa e cheia de diversão para alegrar a Páscoa!", 95.99, "produto27.png", 100, 3, 4),
+
+ -- Dia Quatro
+ 
+ INSERT INTO produto (nome, descricao, preco, imagem, qtd_estoque, marcaId, categoriaId) 
+ VALUES ("Barra de Chocolate ao Leite Suflair 80g - Nestlé", "A Barra de Chocolate Suflair ao Leite 80g - Nestlé é um chocolate aerado que derrete suavemente na boca, com fórmula cremosa e sabor ao leite", 9.99, "produto1.png", 100, 1,1),
+ ("Barra de Chocolate ao Leite Garoto 80g", "A Barra de Chocolate ao Leite Garoto 80g é um clássico da marca Garoto, reconhecida pela qualidade e sabor marcante.", 8.99, "produto2.png", 100, 2,1)
+ ("Barra de Chocolate Alpino Nestlé - 85g", "A Barra de Chocolate Alpino Nestlé Ao Leite 85g oferece o sabor clássico dos Alpes Suíços, com chocolate puro, suave e cremoso que derrete na boca.", 9.99, "produto3.png", 100, 1,1),
+ ("Barra de Chocolate Branco Garoto 80g Cremoso", "A Barra de Chocolate Branco Garoto 80g é um chocolate cremoso e saboroso da marca Garoto, com textura suave e aroma delicado.", 8.99, "produto4.png", 100, 2, 1),
+ ("Barra de Chocolate Galak Nestlé 80g", "A Barra de Chocolate Galak Nestlé 80g é um chocolate branco cremoso, com sabor marcante e textura que derrete na boca.", 9.99, "produto5.png", 100, 1,1),
+ ("Barra de Chocolate Classic Duo Nestlé 80g", "Você não sabe qual escolher, chocolate preto ou branco? Com a Barra de Chocolate Classic Duo Nestlé você não precisa mais!", 9.99, "produto6.png", 100, 1,1);
+
