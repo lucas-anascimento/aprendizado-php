@@ -2,6 +2,7 @@
 session_start();
 require "conexao.php";
 
+<<<<<<< HEAD
 //Caixa de Pesquisa
 $busca = isset($_GET['busca']) ? trim($_GET['busca']) : '';
 
@@ -12,6 +13,11 @@ $sql = "SELECT * FROM produto
 $stmt = $pdo->prepare($sql);
 $stmt->bindValue(':busca', '%' . $busca . '%');
 $stmt->execute();
+=======
+// buscar produtos
+/*$sql = "SELECT * FROM produto";
+$stmtProdutos = $pdo->query($sql);*/
+>>>>>>> 52c90b37ad1ce3dd43cf92e5d5f332b2a1d0e1bb
 
 // adicionar ao carrinho
 if (isset($_POST['produto_id'])) {
@@ -52,6 +58,7 @@ if (isset($_POST['produto_id'])) {
 $totalItensCarrinho = 0;
 
 
+<<<<<<< HEAD
 $produto = null;
 
 if (isset($_GET['id'])) {
@@ -64,6 +71,15 @@ if (isset($_GET['id'])) {
 
     $produto = $stmt->fetch(PDO::FETCH_ASSOC);
 }
+=======
+$id = intval($_GET['id']);
+
+$sql = "SELECT * FROM produto WHERE id = ?";
+$stmt = $pdo->prepare($sql);
+$stmt->execute([$id]);
+
+$produto = $stmt->fetch(PDO::FETCH_ASSOC);
+>>>>>>> 52c90b37ad1ce3dd43cf92e5d5f332b2a1d0e1bb
 
 ?>
 
@@ -92,10 +108,18 @@ if (isset($_GET['id'])) {
     </div>
 
     <!-- Barra de busca -->
+<<<<<<< HEAD
     <!-- Barra de busca -->
     <form method="GET" action="resultadoBusca.php" class="d-flex flex-grow-1 mx-3">
       <input class="form-control me-2" type="search" name="busca" placeholder="Buscar Produto" aria-label="Buscar">
 
+=======
+    <form class="d-flex flex-grow-1 mx-3">
+      <input class="form-control me-2" type="search" placeholder="Buscar Produto" aria-label="Buscar">
+      <button class="btn btn-outline-light" type="submit">
+        <i class="bi bi-search">Busca</i>
+      </button>
+>>>>>>> 52c90b37ad1ce3dd43cf92e5d5f332b2a1d0e1bb
     </form>
 
     <!-- Ações à direita -->
@@ -143,9 +167,15 @@ if (isset($_GET['id'])) {
         </a>
         
         <ul class="dropdown-menu">
+<<<<<<< HEAD
             <li><a class="dropdown-item" href="produtosCategorias.php?categoria=3">Trufas</a></li>
             <li><a class="dropdown-item" href="produtosCategorias.php?categoria=1">Barras</a></li>
             <li><a class="dropdown-item" href="produtosCategorias.php?categoria=2">Caixas</a></li>
+=======
+            <li><a class="dropdown-item" href="#">Trufas</a></li>
+            <li><a class="dropdown-item" href="#">Barras</a></li>
+            <li><a class="dropdown-item" href="#">Caixas</a></li>
+>>>>>>> 52c90b37ad1ce3dd43cf92e5d5f332b2a1d0e1bb
         </ul>
         </div> <!--Final CHOCOLATE -->
 
@@ -170,7 +200,11 @@ if (isset($_GET['id'])) {
         
         <ul class="dropdown-menu">
             <li><a class="dropdown-item" href="#">Cestas e Presentes</a></li>
+<<<<<<< HEAD
             <li><a class="dropdown-item" href="produtosCategorias.php?categoria=2">Caixas</a></li>
+=======
+            <li><a class="dropdown-item" href="#">Caixas</a></li>
+>>>>>>> 52c90b37ad1ce3dd43cf92e5d5f332b2a1d0e1bb
             
             
         </ul>
@@ -184,7 +218,11 @@ if (isset($_GET['id'])) {
         
         <ul class="dropdown-menu">
             <li><a class="dropdown-item" href="#">Ovo de Páscoa</a></li>
+<<<<<<< HEAD
             <li><a class="dropdown-item" href="produtosCategorias.php?categoria=4">Ovo de Páscoa Infantil</a></li>
+=======
+            <li><a class="dropdown-item" href="#">Ovo de Páscoa Infantil</a></li>
+>>>>>>> 52c90b37ad1ce3dd43cf92e5d5f332b2a1d0e1bb
             <li><a class="dropdown-item" href="#">Bolo de Páscoa</a></li>
             
         </ul>

@@ -166,7 +166,11 @@ if (isset($_SESSION['id'])) {
         
         <ul class="dropdown-menu">
             <li><a class="dropdown-item" href="#">Waffer</a></li>
+<<<<<<< HEAD
             <li><a class="dropdown-item" href="produtosCategorias.php?categoria=2">Cookies</a></li>
+=======
+            <li><a class="dropdown-item" href="#">Cookies</a></li>
+>>>>>>> 52c90b37ad1ce3dd43cf92e5d5f332b2a1d0e1bb
             
         </ul>
         </div> <!--Final Biscoitos -->
